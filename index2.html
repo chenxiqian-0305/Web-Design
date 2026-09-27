@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Notes</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/today.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="coding-page">
+    <header class="main-header">
+        <a class="logo" href="index.html">0_1</a>
+        <div class="menu burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="index.html">main</a>
+                    <div class="hover-box"></div>
+                </li>
+                <li>
+                    <a href="index.html">about</a>
+                    <div class="hover-box"></div>
+                </li>
+                <li>
+                    <a href="index.html">contact</a>
+                    <div class="hover-box"></div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="coding-main">
+
+        <section class="coding-hero">
+            <div class="coding-mark" aria-hidden="true">
+                <span class="coding-square square-purple"></span>
+                <span class="coding-square square-green"></span>
+                <span class="coding-square square-blue"></span>
+            </div>
+            <h1>Coding</h1>
+        </section>
+
+        <section class="coding-panel">
+            <div class="language-tabs" aria-label="coding languages">
+                <button class="language-tab active" type="button" data-topic="html">HTML</button>
+                <button class="language-tab" type="button" data-topic="css">CSS</button>
+                <button class="language-tab" type="button" data-topic="php">PHP</button>
+                <button class="language-tab" type="button" data-topic="js">JS</button>
+            </div>
+            <div class="coding-content" data-page-content>
+
+                <article class="coding-section">
+                    <h2><span></span>Introduction</h2>
+                    <p data-content-field="introduction">Loading...</p>
+                </article>
+
+                <article class="coding-section">
+                    <h2><span></span>Main concept</h2>
+                    <p data-content-field="mainConcept">Loading...</p>
+                </article>
+
+                <article class="coding-section">
+                    <h2><span></span>My note</h2>
+                    <p data-content-field="myNote">Loading...</p>
+                </article>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>

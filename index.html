@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chenxiqian Personal Website</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/today.js"></script>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <a class="logo" href="index2.html">0_1</a>
+        <div class="menu burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="navbar">
+        <ul>
+        <li>
+            <a href="index2.html">main</a>
+            <div class="hover-box"></div>
+        </li>
+        <li>
+            <a href="index2.html">about</a>
+            <div class="hover-box"></div>
+        </li>
+        <li>
+            <a href="index2.html">contact</a>
+            <div class="hover-box"></div>
+        </li>
+    </ul>
+</nav>
+
+    </header>
+    <!-- HERO -->
+    <section class="hero-section">
+    <div class="hero-stage">
+        <span class="hero-word hero-word-left">Hallo,</span>
+        <div class="hero-center">
+            <div class="pink-bar float"></div>
+            <div class="blue-circle float">
+                <span class="circle-face">0_1</span>
+            </div>
+            <div class="green-bar float"></div>
+        </div>
+        <span class="hero-word hero-word-right">world :D</span>
+    </div>
+    <div class="hero-title">Chenxiqian's personal website</div>
+    <div class="hero-mobile-name">Chenxiqian</div>
+
+</section>
+    <!-- INTRO -->
+    <section class="intro-section">
+        <h2 class="title-intro">intro</h2>
+        <a class="content-box section-link" href="index2.html">
+            Welcome to my personal space! I'm Chenxiqian.
+            Here, I share my college life at NYCU, documenting my growth in tech and finance, alongside a collection of my favorite digital drawings.
+        </a>
+    </section>
+
+    <!-- NOTE -->
+
+    <section class="note-section">
+        <h2 class="title-note">my note</h2>
+        <a class="note-container section-link" href="index2.html">
+            <div class="note-img-placeholder"><img src="IMG1.PNG"></div>
+            <div class="note-text">
+                <h3>Finance</h3>
+                <p>
+                    An insightful exploration of various financial markets and instruments. This section provides detailed introductions to diverse financial products, analyzing market trends and understanding how global capital works.
+                </p>
+            </div>
+        </a>
+        <a class="note-container section-link" href="index2.html">
+            <div class="note-img-placeholder"><img src="IMG3.PNG"></div>
+            <div class="note-text">
+                <h3>Coding</h3>
+                <p>
+                    A collection of my web development classs. Focused on modern web design, this section showcases practical applications using core technologies including HTML, CSS, JavaScript, and dynamic backend development with PHP.
+                </p>
+            </div>
+        </a>
+    </section>
+
+    <!-- DRAW -->
+
+    <section class="draw-section">
+        <h2 class="title-draw">my draw</h2>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="IMG1.PNG">
+                    <div class="card-caption">coins</div>
+
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="IMG2.PNG">
+                    <div class="card-caption">star</div>
+
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="IMG3.PNG">
+                    <div class="card-caption">notebook</div>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <footer>&copy;All Right Reserved.</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+
+        var swiper = new Swiper(".mySwiper", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            loop: true,
+            coverflowEffect: {
+                rotate: 50,
+                stretch: 0,
+                depth: 100,
+                modifier: 1,
+                slideShadows: true,
+
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+
+            },
+
+        });
+    </script>
+
+</body>
+
+</html>
